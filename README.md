@@ -99,7 +99,7 @@ If this was useful, consider [starring the repository](https://github.com/crypto
 
 This quiz is for education only. It is not financial, legal or investment advice. Company, wallet and product names appear only to show how scammers impersonate them. They do not imply wrongdoing by those companies. Scenarios are composites of observed patterns unless a public source is linked.
 
-Found an error? Open a "Report an inaccuracy" issue or write to cryptostrapon@proton.me. Verified corrections are fixed as soon as we can and noted in the changelog.
+Found an error? Open a "Report an inaccuracy" issue or write to cryptostrapon@pm.me. Verified corrections are fixed as soon as we can and noted in the changelog.
 
 ## Also on the website
 
