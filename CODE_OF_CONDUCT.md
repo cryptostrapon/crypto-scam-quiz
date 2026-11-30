@@ -18,6 +18,6 @@ We want this project to be useful and calm for everyone who cares about crypto s
 
 ## Enforcement
 
-Maintainers may edit, hide or delete comments and issues, lock threads, and block accounts that break these rules, without prior warning. Reports: cryptostrapon@proton.me.
+Maintainers may edit, hide or delete comments and issues, lock threads, and block accounts that break these rules, without prior warning. Reports: cryptostrapon@pm.me.
 
 This policy is adapted in spirit from the Contributor Covenant 2.1.
