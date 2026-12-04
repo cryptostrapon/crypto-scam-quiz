@@ -103,7 +103,7 @@ Found an error? Open a "Report an inaccuracy" issue or write to cryptostrapon@pm
 
 ## Also on the website
 
-This repository holds the 50 core scenarios. The version on [cryptostrapon.com/scam-quiz](https://cryptostrapon.com/scam-quiz) also adds one question for every published investigation, so it keeps growing and now has 108 scenarios. The 50 core scenarios here are the same as the first 50 there.
+This repository holds the 50 core scenarios. The version on [cryptostrapon.com/scam-quiz](https://cryptostrapon.com/scam-quiz) also adds one question for every published investigation, so it keeps growing and now has 110 scenarios. The 50 core scenarios here are the same as the first 50 there.
 
 ## Changelog
 
